@@ -1,0 +1,111 @@
+{
+  "expo": {
+    "name": "Pak Parts",
+    "slug": "SparePartsApp",
+    "scheme": "spareparts",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "extraPods": [
+              {
+                "name": "GoogleUtilities",
+                "modular_headers": true
+              },
+              {
+                "name": "RecaptchaInterop",
+                "modular_headers": true
+              },
+              {
+                "name": "AppCheckCore",
+                "version": "11.2.0"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icons/notification-icon.png",
+          "color": "#0E7A43",
+          "sounds": [],
+          "iosDisplayInForeground": true
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location to find nearby spare parts shops."
+        }
+      ],
+      "expo-apple-authentication",
+      "expo-web-browser",
+      "expo-localization"
+    ],
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D1210"
+    },
+    "ios": {
+      "bundleIdentifier": "com.nextgminds.spareparts",
+      "buildNumber": "1",
+      "deploymentTarget": "13.0",
+      "supportsTablet": true,
+      "usesAppleSignIn": true,
+      "config": {
+        "googleSignIn": {
+          "reservedClientId": "694723715137-pf3gofmnacnpf31toiciat7qe2i8i35i.apps.googleusercontent.com"
+        }
+      },
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "UIBackgroundModes": ["remote-notification"],
+        "NSLocationWhenInUseUsageDescription": "We need your location to find nearby spare parts shops and show them on the map.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location to find nearby spare parts shops and show them on the map.",
+        "NSCameraUsageDescription": "We need camera access to capture and upload shop photos and documents.",
+        "NSPhotoLibraryUsageDescription": "We need access to your photo library to upload shop images and documents.",
+        "NSPhotoLibraryAddOnlyUsageDescription": "We need permission to save photos to your library.",
+        "NSMicrophoneUsageDescription": "Microphone access may be needed for future features.",
+        "NSCalendarsUsageDescription": "Calendar access for scheduling shop visits.",
+        "NSContactsUsageDescription": "Contacts access for shop communication.",
+        "UIStatusBarStyle": "UIStatusBarStyleDarkContent",
+        "UIViewControllerBasedStatusBarAppearance": false
+      }
+    },
+    "android": {
+      "package": "com.nextgminds.spareparts",
+      "permissions": [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyD8oFpDVac45sKPLmz6-gax0L_JM-GTLcc"
+        }
+      },
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D1210"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1cdb1b21-405c-4974-87a5-a41f1016e65c"
+      }
+    },
+    "owner": "mooman656",
+    "privacyUrl": "https://sites.google.com/view/spareparts-privacy-policy/home",
+    "supportsTablet": true
+  }
+}

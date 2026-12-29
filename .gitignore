@@ -1,0 +1,26 @@
+# Dependencies
+**/node_modules/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build outputs
+**/dist/
+**/build/
+**/.expo/
+**/coverage/
+
+# Logs
+**/*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Uploaded user documents and runtime files
+/PakWheelBE/uploads/
+
+# Diagnostic files
+/PakWheelMobileApp/*.zip

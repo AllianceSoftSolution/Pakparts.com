@@ -1,0 +1,31 @@
+{
+  "cli": {
+    "version": ">= 7.8.5",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "autoIncrement": true
+    },
+    "production": {
+      "autoIncrement": true,
+      "distribution": "store",
+      "ios": {
+        "image": "latest"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "122dangerfrom12@gmail.com",
+        "appleTeamId": "7N2GLM69K4"
+      }
+    }
+  }
+}
